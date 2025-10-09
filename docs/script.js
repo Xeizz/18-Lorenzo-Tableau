@@ -465,7 +465,7 @@ const tableGuestData = {
     },
     'ercafa': {
         name: 'ER CAFA',
-        guests: ['Cafa', 'Seve', 'Gabry', 'Christian', 'Tiziano', 'Lalle', 'Seri', 'Agostini']
+        guests: ['Cafa', 'Seve', 'Gabry', 'Christian', 'Tiziano', 'Seri', 'Agostini']
     },
     'oldschool': {
         name: 'OLD SCHOOL',
