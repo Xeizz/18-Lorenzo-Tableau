@@ -453,7 +453,7 @@ function createConfetti() {
 const tableGuestData = {
     'family': {
         name: 'FAMILY',
-        guests: ['Mamma Gabriella', 'Nonna Uccia', 'Aurora', 'Melissa', 'Antonio', 'Zia Claudia']
+        guests: ['Mamma Gabriella', 'Nonna Uccia', 'Aurora', 'Melissa', 'Antonio', 'Zia Claudia', 'Cristina', 'Valentina']
     },
     'soccer': {
         name: 'SOCCER',
@@ -473,7 +473,7 @@ const tableGuestData = {
     },
     'class': {
         name: 'CLASS',
-        guests: ['Carlotta', 'Singh', 'Fusco', 'Perinelli', 'Bersa', 'Moriconi', 'Colangeli', 'Eleonora', 'Caputo', 'Rossi']
+        guests: ['Carlotta', 'Singh', 'Fusco', 'Perinelli', 'Bersa', 'Moriconi', 'Colangeli', 'Eleonora', 'Rossi']
     }
 };
 
